@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "seq": 3,
+  "generated_at": "2026-12-09T11:37:23Z",
+  "expires_at": "2027-03-09T11:37:23Z",
+  "announcement": null,
+  "announcement_url": null,
+  "hub": {
+    "version": "0.4.7-release",
+    "min_su_version": 2021,
+    "size": 339980,
+    "sha256": "5518bb415da23b8e4f0238544b740c9d2ae384155bda937e99b285304be8869f",
+    "download_path": "/files/5518bb415da23b8e4f0238544b740c9d2ae384155bda937e99b285304be8869f/hi_hub-0.4.7-release.rbz",
+    "released_at": "2026-12-09",
+    "notes": "HI Hub 0.4.7-release."
+  },
+  "plugins": [
+    {
+      "plugin_id": "hi_xref_manager",
+      "name": "HI Xref Manager Release",
+      "extension_name": "HI Xref Manager Release",
+      "install_dir": "hi_xref_manager_release",
+      "loader_file": "hi_xref_manager_release.rb",
+      "buy_url": null,
+      "releases": [
+        {
+          "version": "2.2.0-release",
+          "min_su_version": 2021,
+          "size": 231418,
+          "sha256": "a5f774f2b5a3ebdbdfdf79201bb5316682b48adbae1bec25c29f5c41c7b11252",
+          "download_path": "/files/a5f774f2b5a3ebdbdfdf79201bb5316682b48adbae1bec25c29f5c41c7b11252/hi_xref_manager-2.2.0-release.rbz",
+          "released_at": "2026-12-09",
+          "notes": "HI Xref Manager Release 2.2.0-release."
+        }
+      ]
+    },
+    {
+      "plugin_id": "hi_deep_paint",
+      "name": "HI Deep Paint",
+      "extension_name": "HI Deep Paint",
+      "install_dir": "hi_deep_paint",
+      "loader_file": "hi_deep_paint.rb",
+      "buy_url": null,
+      "releases": [
+        {
+          "version": "1.0.6",
+          "min_su_version": 2021,
+          "size": 9173,
+          "sha256": "9d96046ea5383f88831939903b39989ff1b9f6b1c12ffa434fb0d066d74edd05",
+          "download_path": "/files/9d96046ea5383f88831939903b39989ff1b9f6b1c12ffa434fb0d066d74edd05/hi_deep_paint-1.0.6.rbz",
+          "released_at": "2026-12-09",
+          "notes": "HI Deep Paint 1.0.6."
+        }
+      ]
+    }
+  ]
+}
