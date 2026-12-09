@@ -1,18 +1,18 @@
 {
   "format_version": 1,
-  "seq": 4,
-  "generated_at": "2026-12-09T11:50:29Z",
-  "expires_at": "2027-03-09T11:50:29Z",
+  "seq": 5,
+  "generated_at": "2026-12-09T12:48:58Z",
+  "expires_at": "2027-03-09T12:48:58Z",
   "announcement": null,
   "announcement_url": null,
   "hub": {
-    "version": "0.4.8-release",
+    "version": "0.4.9-release",
     "min_su_version": 2021,
-    "size": 342886,
-    "sha256": "84bdc3be58521d37b060a1d7066ef5999a7cb6efdeeb1175511d1fe84de734f3",
-    "download_path": "/files/84bdc3be58521d37b060a1d7066ef5999a7cb6efdeeb1175511d1fe84de734f3/hi_hub-0.4.8-release.rbz",
+    "size": 343597,
+    "sha256": "733660a26a9f5c0641541e07f68e0788b4e8dc2d4412017dc99d7a0aac39b16a",
+    "download_path": "/files/733660a26a9f5c0641541e07f68e0788b4e8dc2d4412017dc99d7a0aac39b16a/hi_hub-0.4.9-release.rbz",
     "released_at": "2026-12-09",
-    "notes": "HI Hub 0.4.8-release: Hub hien trong danh muc, tu cap nhat nhu Updater."
+    "notes": "HI Hub 0.4.9-release: va loi tu cap nhat move_file_ex sai namespace Win32. Ban cu dang cai can cai tay 0.4.9 mot lan."
   },
   "plugins": [
     {
